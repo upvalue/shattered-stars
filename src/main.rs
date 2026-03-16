@@ -15,7 +15,7 @@ struct Cli {
     )]
     socket: String,
 
-    #[arg(long, default_value = "./scripts/")]
+    #[arg(long, default_value = "./lua/")]
     scripts_dir: String,
 
     #[command(subcommand)]
